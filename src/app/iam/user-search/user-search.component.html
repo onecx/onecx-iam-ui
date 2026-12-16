@@ -15,7 +15,7 @@
         <p-floatlabel variant="on" class="min-w-min w-full w-11rem">
           <p-select
             id="iam_user_search_criteria_provider"
-            styleClass="w-full input-field-correction"
+            class="w-full input-field-correction"
             formControlName="provider"
             appendTo="body"
             [options]="providers"
@@ -37,7 +37,7 @@
         <p-floatlabel variant="on" class="min-w-min w-full w-8rem">
           <p-select
             id="iam_user_search_criteria_issuer"
-            styleClass="w-full input-field-correction"
+            class="w-full input-field-correction"
             formControlName="issuer"
             appendTo="body"
             [options]="domains"
@@ -247,10 +247,10 @@
           <!-- GRID -->
           <ng-template pTemplate="gridItem" let-user>
             <div class="col-6 md:col-4 xl:col-3 p-2">
-              @let styleClass = userViewPermission ? 'hover:bg-gray-200 cursor-pointer' : '';
+              @let class = userViewPermission ? 'hover:bg-gray-200 cursor-pointer' : '';
               <p-card
                 [id]="'iam_user_search_data_grid_' + user.id"
-                [styleClass]="'relative m-1 ' + styleClass"
+                [class]="'relative m-1 ' + class"
                 [attr.tabindex]="0"
                 (click)="onDetail($event, user)"
                 (keydown.enter)="onDetail($event, user)"
